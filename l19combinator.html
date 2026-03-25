@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Combinator</title>
+        <link href="./css/l19combinator.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+
+        <h3>Tag to Tag</h3>
+
+        <div>
+            <span>i am span inside of div > span </span>
+        </div>
+
+        <div>
+            i am div outside of div 
+        </div>
+
+        <span>i am span outside of div < span </span>
+
+        <hr/>
+
+
+
+        <h3>Multi Tag to Tag </h3>
+
+        <div>
+            <span>
+                <p>i am p tag inside of div > span > p</p>
+            </span>
+        </div>
+
+        <div>
+            <p>i am p tag inside of div > p</p>
+        </div>
+
+        <span>
+            <p>i am p tag inside of span > p</p>
+        </span>
+
+        <hr/>
+
+        <h3>Tag to Class</h3>
+
+        <div>
+            <p class="address">i am p tag inside of div > p(address)</p>
+            <span>
+                <b class="address">i am b tag  inside of div > span > b(address)</b>
+            </span>
+        </div>
+
+        <p class="address">i am p tag outside of div > p(address)</p>
+
+        <span>
+            <i class="address">i am i tag outside of div < span > i(address)</i>
+        </span>
+    
+        <hr/>
+
+        <h3>Multi Tag to Class</h3>
+
+        <div>
+            <p class="address">i am p tag inside of div > p(address)</p>
+            <span>
+                <b class="address">i am b tag  inside of div > span > b(address)</b>
+            </span>
+        </div>
+
+        <p class="address">i am p tag outside of div > p(address)</p>
+
+        <span>
+            <i class="address">i am i tag outside of div < span > i(address)</i>
+        </span>
+    
+        <hr/>
+
+        <h3>Multi Tag to Same Class</h3>
+
+        <div>
+            <span>
+                <small class="name">i am samll tag  inside of div > span > small(name)</small>
+            </span>
+            <p class="name">iam p tag inside of div > p (name)</p>
+            <p class="email">i am p tag inside of div >p(email)</p>
+        </div>
+
+        <p class="name">i am p tag outside of div > p(name)</p>
+
+        <hr/>
+
+        <h3>Class to Class</h3>
+
+        <div class="bank">
+            <b>i am b tag inside of div(bank) > b</b>
+            <br/>
+            <span class="money">
+                <b class="currency">i am b tag inside of div(bank) > span(money) > b(currency)</b>
+                <br/>
+                <b class="crypto">i am b tag inside of div(bank) > span(money) > b(crypto)</b>
+            </span>
+        </div>
+
+        <hr/>
+
+        <h3>Class to Tag</h3>
+
+        <div class="poem">
+            <p>i am  p tag inside of div(poem) > p</p>
+            <b>i am b tag inside of div(poem) > b</b>
+        </div>
+
+         <hr/>
+
+        <h3>Class to Multi Tag</h3>
+
+        <div class="poem">
+            <p>i am  p tag inside of div(poem) > p</p>
+            <b>
+                <span>i am span tag inside of div(poem) > b > span</span>
+            </b>
+        </div>
+
+        <hr/>
+
+        <!-- Same Class  -->
+
+        <h3>Same Class</h3>
+        <div>
+            <ul>
+                <li class="mobile sam">Samsung</li>
+                <li class="mobile mi">Redmi</li>
+                <li class="mobile vivo">Vivo</li>
+                <li class="mobile oppo">Oppo</li>
+                <li class="mobile ios">Iphone</li>
+            </ul>
+        </div>
+
+         <hr/>
+
+        <h3>Class to Same Class</h3>
+
+        <div class="vehicle">
+            <ul>
+                <li class="car toy">Toyota</li>
+                <li class="car suz">Suzuki</li>
+                <li class="car mit">Mitsubishi</li>
+                <li class="car hon">Honda Fit</li>
+                <li class="car nis">Nissan</li>
+            </ul>
+        </div>
+        
+        <hr/>
+
+        <h3>Class to Tag by Group Selector</h3>
+
+        <div class="div1">
+            <p>i am  p tag inside of div(div1) > p</p>
+            <b>i am b tag inside of div(div1) > b</b>
+        </div>
+
+        <div class="div2">
+            <p>i am  p tag inside of div(div2) > p</p>
+            <b>i am b tag inside of div(div2) > b</b>
+        </div>
+
+        <hr/>
+
+        <h3>Child Selector</h3>
+
+        <div class="div3">
+            <b>i am b tag inside of div3 > b1</b>
+            <p>i am p tag inside of div3 > p1</p>
+            <i>i am i tag inside of div3 > i1</i>
+
+            <div class="div4">
+                <b>i am b tag inside of div3 > div4 > b2</b>
+                <p>i am p tag inside of div3 > div4 > p2</p>
+                <i>i am i tag inside of div3 >div4 > i2</i>
+            </div>
+            <p>i am p tag indie of div3 > p3</p>
+        </div>
+
+        <div class="div5">
+            <b>i am b tag inside of div5 > b3</b>
+            <p>i am p tag inside of div5 > p4</p>
+            <i>i am i tag inside of div5 > i3</i>
+        </div>
+
+        <hr/>
+
+        <h2>Sibling Selector (2type)</h2>
+
+        <h3>General Sibling Selector ( all sibling )</h3>
+
+        <div class="div6">
+            <b>i am b tag inside of div6 > b1</b>
+            <p>i am p tag inside of div6 > p1</p>
+            <i>i am i tag inside of div6 > i1</i>
+
+            <div class="div7">
+                <b>i am b tag inside of div6 > div7 > b2</b>
+                <p>i am p tag inside of div6 > div7 > p2</p>
+                <i>i am i tag inside of div6 >div7 > i2</i>
+            </div>
+
+            <div class="div8">
+                <b>i am b tag inside of div6 > div8 > b2</b>
+                <p>i am p tag inside of div6 > div8 > p2</p>
+                <i>i am i tag inside of div6 >div8 > i2</i>
+            </div>
+            <p>i am p tag indie of div6 > p3</p>
+        </div>
+
+        <b>i am b tag outside div6 of b3</b>
+        <p>i am p tag outside div6 of  p4</p>
+        <i>i am i tag outside div6 of  i3</i>
+
+        <div class="div9">
+            <b>i am b tag inside of div9 > b3</b>
+            <p>i am p tag inside of div9 > p4</p>
+            <i>i am i tag inside of div9 > i3</i>
+        </div>
+
+        <hr/>
+
+        <h3>Adjacent Sibling Selector</h3>
+
+        <div class="div10">
+            <b>i am b tag inside of div10 > b1</b>
+            <p>i am p tag inside of div10 > p1</p>
+            <i>i am i tag inside of div10 > i1</i>
+
+            <div class="div11">
+                <b>i am b tag inside of div10 > div11 > b2</b>
+                <p>i am p tag inside of div10 > div11 > p2</p>
+                <i>i am i tag inside of div10 >div11 > i2</i>
+            </div>
+
+            <div class="div12">
+                <b>i am b tag inside of div10 > div12 > b2</b>
+                <p>i am p tag inside of div10 > div12 > p2</p>
+                <i>i am i tag inside of div10 >div12 > i2</i>
+            </div>
+            <p>i am p tag indie of div10 > p3</p>
+        </div>
+
+        <br/>
+
+        <b>i am b tag outside div10 of b3</b>
+        <p>i am p tag outside div10 of  p4</p>
+        <i>i am i tag outside div10 of  i3</i>
+
+        <div class="div13">
+            <b>i am b tag inside of div13 > b3</b>
+            <p>i am p tag inside of div13 > p4</p>
+            <i>i am i tag inside of div13 > i3</i>
+        </div>
+
+
+    </body>
+</html>
+
+<!-- 12SC   -->

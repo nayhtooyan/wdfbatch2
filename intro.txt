@@ -1,0 +1,102 @@
+
+
+What kind of class ?
+
+Foundation - front end 
+
+Web Development Foundation
+
+
+
+
+
+Programming 
+
+Game Development 
+
+
+Application Development 
+
+Android 
+Ios  
+
+
+Software Development 
+window
+zoom.exe
+
+linux 
+
+mac
+
+
+
+first - pressure 
+      -  
+second   -    resbonsibility 
+            - install 
+
+
+About Video Record 
+
+      - 7 days 
+Attendance Form  
+
+-------------------------------------------------
+
+WED DEVELOPMENT  
+- website on browser
+- website ( facebook, youtube  )
+- hardware , software 
+
+Window Os 
+Linux Os
+Mac Os
+
+Application - no 
+ 
+    Mobile 
+     - Android
+     - Ios
+
+Game 
+
+Website 
+- Static website ( Read only )
+- Dynamaic website (Read / write / create / delete / blame / funny )
+
+Web App - 24 hour online service
+        - cashier small computer
+
+---------------------------------------------------
+
+HTML 
+CSS 
+
+JavaScript 
+BootStrap - CSS Library 
+jQuery - JavaScript Library
+
+
+
+Web developer 
+
+Frontend developer
+Backend developer - java , php
+full-stack developer
+
+
+----------------------------------------
+
+HTML - hyper text markup lanagauge 
+type ( format )
+audio.mp3
+Video.mp4 
+note.txt
+zoom.apk 
+
+
+hyper.html
+
+Browser understanding lanagauge
+

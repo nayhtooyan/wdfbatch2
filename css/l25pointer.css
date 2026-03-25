@@ -1,0 +1,49 @@
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pointercontainer{
+    width: 30px;
+    height: 200px;
+
+    background-color: red;
+
+    animation-name: firstani;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+            /* top , bottom , center ,left , right  */
+    /* transform-origin: top; */
+}
+
+.pointer{
+    width: 30px;
+    height: 30px;
+
+    background-color: skyblue;
+    border-radius: 50%;
+
+    display: block;
+
+    transform: translateY(80px);
+}
+
+/* animation  */
+/* @keyframes animation name{
+
+} */
+
+@keyframes firstani{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+/* 28KE */

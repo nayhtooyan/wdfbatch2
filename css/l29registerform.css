@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Stick&display=swap');
+
+:root{
+    --wcc:#f4f4f4;
+    --gyc:#777;
+    --dbu:darkblue;
+    --occ:orange;
+    --gre:green;
+}
+
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* font-family: "Stick", sans-serif; */
+}
+
+.container{
+    width: 480px;
+
+    background-color: var(--wcc);  
+    border-radius: 5px;
+    /* h v b c  */
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, .3);
+    font-family: "Stick", sans-serif;   
+}
+
+.container h2{
+    text-align: center;
+}
+
+.container form{
+    padding: 30px 40px;
+}
+
+.form-group{
+    margin-bottom: 30px;
+}
+
+.form-group label{
+    display: block;
+    color: var(--gyc);
+
+    margin-bottom: 5px;
+}
+
+.form-group .form-control{
+    width: 100%;
+    
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+.form .btn{
+    width: 100%;
+
+    background-color: var(--dbu);
+    color: #fff;
+
+    font-size: 1rem;
+    padding: 10px;
+
+    cursor: pointer;
+
+    border: none;
+    border-radius: 4px;
+
+    transition: background-color .3s ;
+}
+
+.btn:hover{
+    background-color: var(--occ);
+}
+
+.btn:active{
+    background-color: var(--gre);
+}
+
+.form-group .form-control::placeholder{
+    color: red;
+    font-family: 'Stick';
+}
+
+/* 4CE */

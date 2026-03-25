@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>LocalStorage</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            // Database 
+            // (i) temporary storage
+            // (ii) per storage 
+
+            // (i) temporary storage (local)
+            //     client side 
+            //     brower not same (storage) chrome , firefox , opeara , barave ,ie 
+            //     chorme - application - locak storage , session storage , cookies 
+
+            // (ii) Per Storage (mysql , mongdb , microsoft sql , firebase , ....)
+
+            // // Local is more faster then per 
+
+            // cookies             Local Storage                   Session Storage
+            // 4kb                 5-20 mb                         5 mb 
+            // All Tabs            All Tabs                        private
+            // All Windows         All windows                     Tab close
+            // when delete/        delete/timer                        
+            // timer 
+            // brower/server       brower                          brower         
+            
+            
+            //Local Storage
+            // CRUD 
+            // C = Create , R = read , U = update , D = delete 
+
+            // Create 
+                        // setItem(key,value)
+            // localStorage.setItem('name','maung maung');
+            // localStorage.setItem('age',29);
+            // localStorage.setItem('city',"yangon");
+
+            // //Update 
+
+            // //Method 1
+            // localStorage.setItem('name','aung aung');
+
+            // //Method 2 
+            // localStorage.city = "mandalay";
+
+            // //Read 
+            // //Method 1 
+            // const getname = localStorage.name;
+            // const getage =  localStorage.age;
+            // const getcity = localStorage.city;
+
+            // console.log(getname , getage,getcity);
+            // console.log(typeof getname , typeof getage , typeof getcity);
+
+            // //Method 2 
+            //                         // getItem(key)
+            // const name = localStorage.getItem('name');
+
+            // console.log(name);
+            
+            // //Delete 
+
+            // // Method 1 (Single Delete)
+            //             // removeItem(key)
+            // // localStorage.removeItem('age');
+
+            // //Method 2 (All Delete)
+            // localStorage.clear();
+
+            // -----------------------------------------------------
+          
+            //Session Storage 
+            // same as local storage 
+
+             // Create 
+                        // setItem(key,value)
+            sessionStorage.setItem('name','maung maung');
+            sessionStorage.setItem('age',29);
+            sessionStorage.setItem('city',"yangon");
+
+            //Update 
+
+            //Method 1
+            sessionStorage.setItem('name','aung aung');
+
+            //Method 2 
+            sessionStorage.city = "mandalay";
+
+            //Read 
+            //Method 1 
+            const getname = sessionStorage.name;
+            const getage =  sessionStorage.age;
+            const getcity = sessionStorage.city;
+
+            console.log(getname , getage,getcity);
+            console.log(typeof getname , typeof getage , typeof getcity);
+
+            //Method 2 
+                                    // getItem(key)
+            const name = sessionStorage.getItem('name');
+
+            console.log(name);
+            
+            //Delete 
+
+            // Method 1 (Single Delete)
+                        // removeItem(key)
+            sessionStorage.removeItem('age');
+
+            //Method 2 (All Delete)
+            sessionStorage.clear();
+        </script>
+    </body>
+</html>
+
+
+<!-- AYA  -->
+<!-- UAB  -->
+<!-- 19LS  -->
+
+
+
+

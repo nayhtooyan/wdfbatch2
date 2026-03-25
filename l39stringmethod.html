@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>String Method</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            let firstname = 'Maung';
+            let lastname = "Zaw";
+
+            console.log(firstname,lastname);
+            console.log(firstname.length);
+
+            // Concat (+)
+
+            let fullname = firstname + " " + lastname ;
+
+            console.log(fullname);
+
+            // concat(string)
+            // Mainstring.concat(string)
+
+            console.log(firstname.concat(lastname));
+
+
+            // Append (+=)
+
+            let name1 = "Lu";
+            let name2 = "Hpring";
+
+            console.log(name1 + name2);
+            console.log(name1.concat(name2));
+            // = Assignment operator 
+            // name1 = name2 ;
+            name1 += name2;
+
+            console.log(name1);// LuHpring
+
+            let num1 = 50;
+            let num2 = 20;
+
+            // num1 = num2;
+            // num1 = num1 + num2;
+            num1 += num2;
+
+            console.log(num1);
+
+            // String is character array in js 
+
+            let girl = "May Myat Noe";
+
+            console.log(girl);
+            console.log(typeof girl);
+            console.log(girl.length);
+            console.log(girl[0]);
+            console.log(girl[5]);
+            console.log(girl[girl.length-1]);
+
+            //charSt() string method 
+
+            const name = 'Aung Zaw';
+
+            // console.log(name[5]);
+            console.log(name.charAt(5));
+            console.log(name.charAt(name.length-1));
+
+
+            //includes()
+
+            let favfruit = "stawberry";
+
+            console.log(favfruit);
+            console.log(favfruit.includes("st")); //true 
+            console.log(favfruit.includes('bery')); //false
+
+            //replace(old,new)
+
+            let gf = "unknown";
+
+            console.log(gf);
+            console.log(gf.replace("unknown","Lu Hpring"));
+            console.log(gf.replace("un","U"));
+
+            let favcolor = "green";
+
+            console.log(favcolor.replace("green",'blue'));
+
+
+                    // start,end 
+            //substring(index,lenght)
+
+            let js = "JavaScript is very powerful language";
+
+            console.log(js);
+            console.log(js.length);
+            console.log(js.substring(0,10)); //JavaScript
+            console.log(js.substring(1,10)); //avaScript
+            console.log(js.substring(0,10)+"... Read More");
+            console.log(js.substring(0,10).concat('....'));
+
+            //Change Case 
+
+            console.log(js.toLowerCase());
+            console.log(js.toUpperCase());
+        
+
+        </script>
+    </body>
+</html>
+
+<!-- 4AE  -->
+
+
+
+

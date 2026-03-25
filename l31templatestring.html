@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Template String</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+        <h1>Hello JavaScript</h1>
+        
+        <ul>
+            <li>Name : Aung Aung</li>
+            <li>Age : 25</li>
+            <li>Job : Designer</li>
+            <li>City : Yangon</li>
+        </ul>
+
+        <script type="text/javascript">
+            
+            
+            // var fullname = "Kyaw Kyaw";
+            // console.log(fullname);
+
+            // let fullname = "Aye Aye";
+            // console.log(fullname);
+
+            // let fullname;
+            // fullname = 'Su Su';
+            // var fullname; //undefined
+            // var fullname = 'May May';
+                // fullname = "Ko Ko";
+            // console.log(fullname); //undefined
+
+
+            // can't override so can't value 
+            // const fullname = 'su su';
+            // console.log(fullname);
+
+            const name = "Lu Hpring";
+            const age = 28;
+            const job = "Singer"
+            const city = "Nay Pyi Taw";
+
+            let liststyles;
+            console.log(liststyles);
+
+            liststyles = "<h1>Hello ABC</h1>";
+            // single line 
+            
+            // liststyles = "<ul><li>Name : Aung Aung</li><li>Age : 25</li><li>Job : Designer</li><li>City : Yangon</li></ul>"
+        
+            // Without Template String 
+            liststyles ="<ul>"+ 
+                            "<li>Name : "+ name + "</li>"+
+                            "<li>Age : " + age + "</li>"+
+                            "<li>Job : " + job + "</li>"+
+                            "<li>City : " + city + "</li>"+
+                        "</ul>";
+            console.log(liststyles);
+
+
+            // Template String 
+            let liststyle2 =`<ul>
+                                <li>Name : ${name}</li>
+                                <li>Age : ${age}</li>
+                                <li>Job : ${job}</li>
+                                <li>City : ${city}</li>
+                            </ul>`;
+
+            console.log(liststyle2);
+            document.write(liststyles);
+            document.write(liststyle2);
+
+
+
+        </script>
+    </body>
+</html>
+
+<!-- 10EI  -->

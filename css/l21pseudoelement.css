@@ -1,0 +1,43 @@
+/* Pseudo Element (::) */
+
+.paragraph1{
+    user-select: none;
+    
+}
+
+/* .paragraph1::first-line{
+    background-color: blue;
+    color: red;
+} */
+
+.paragraph1::first-letter{
+    color: green;
+    font-size: 50px;
+}
+
+.paragraph1::selection{
+    /* can't use in selection  */
+    /* font-size: 25px; */
+
+    background-color: pink;
+    color: steelblue;
+}
+
+/* Main in Css */
+
+/* ::before  */
+/* ::after  */
+
+/* content is used to add text and mainly  used  */
+
+.paragraph1::before{
+    content: "hey i am working";
+
+    color: red;
+}
+
+.paragraph1::after{
+    content: "  hey i am working after";
+
+    color: blue;
+}

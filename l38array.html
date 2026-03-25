@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Array</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            let boy = 'aung aung';
+            console.log(boy);
+
+            // let arrboy = new Array('aung aung',"maung maung","zaw zaw");
+
+            const arrboy = ['aung aung',"maung maung","zaw zaw"];
+            console.log(arrboy);
+            console.log(arrboy.length);
+            console.log(typeof arrboy);
+
+            console.log(arrboy[0]); //aung aung
+            console.log(arrboy[2]);//zaw zaw 
+
+            console.log(arrboy[arrboy.length-3]);
+
+            let something = ["hello",589,true,undefined,null,new Date(),["red",'green','blue'],{
+                firstname:"kyaw",
+                lastname:"kyaw",
+                city:"yangon"}];
+            console.log(something);
+
+            console.log(something[0]);
+            console.log(something[6]);
+            console.log(something[6][0]);
+            console.log(something[7]);
+            console.log(something[7].firstname);
+
+            let arrcolor = ['red','green','blue','white'];
+                // arrcolor = ['black'];
+                arrcolor[2] = "black";
+                arrcolor[0] = 'purple';
+                arrcolor[4] = "steelblue";
+
+            console.log(arrcolor);
+            console.info(arrcolor);
+            console.table(arrcolor);
+            console.log(arrcolor.length); //4
+            console.log(arrcolor[1]);
+            console.log(arrcolor[4]);
+
+            let animals = ['cat','dog'];
+                animals[2] = "tiger";
+                animals[5] = "fish";
+
+            console.log(animals);
+            console.log(animals.length);
+            console.log(animals[3]);
+
+            // Nested Array 
+
+            const arrnest = [
+                ['red','green','blue'],
+                ["aung aung",'zaw zaw','aye aye'],
+                ['cat','dog','lion'],
+                ['laptop','desktop','mobile',['window','linux']]
+            ];
+
+            console.log(arrnest);
+            console.log(arrnest[0][1]);
+            console.log(arrnest[2][2]);
+            console.log(arrnest[3][1]);
+            console.log(arrnest[3][3][1]);
+
+        </script>
+    </body>
+</html>
+
+<!-- 4AE  -->
+
+
+
+

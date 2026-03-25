@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Stick&display=swap');
+
+/* Project folder integration */
+/* @font-face only can use font-family and src  */
+@font-face{
+    font-family: "abc";
+    src: url(./../fonts/bbhbartle/bbhbartle.ttf);
+}
+
+@font-face{
+    font-family: 'hello';
+    src: url(./../fonts/rubikgemstones/rubikgemstonesregular.ttf);
+    /* ttf = true type font  */
+}
+
+.p8{
+    background-color: green;
+}
+
+.p7{
+    font-family: "Stick";
+    background-color: skyblue;
+}
+
+.p5{
+    font-family: "abc" !important; 
+}
+
+.p2{
+    font-family: 'hello' !important;
+}
+
+/* src - attribute  */
+/* src function  */
+
+/* src - property  */
+
+/* url() function  */
+
+/* @font-face at rule  */
+
+/* .woff (website readable fomat ) old version */
+/* .ttf */
+/* glbal font to to virtual image   */
+
+/* 28FF  */
+
+.link{
+    text-decoration: none;
+}
+
+/* pseudo class :  */
+
+/* .link:hover{
+    color: red;
+    background-color: skyblue;
+} */
+
+.click:visited{
+    color: yellow;
+}
+
+.cnn:visited{
+    color: red;
+}
+
+.hay{
+    color: red;
+    background-color: skyblue;
+
+    font-family: 'hello';
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    transition: all 0.5s;
+    /* padding: 20px; */
+        /* t/b  l/r */
+    /* padding: 10px 40px; */
+            /* t    r      b    l  */
+    /* padding: 10px 20px 30px 40px; */
+    padding-top: 10px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+
+.hay:hover{
+    color: green;
+    background-color: yellowgreen;
+
+    font-size: 20px;
+}
+
+.p8:hover{
+    font-size: 20px;
+}
+
+.cat:hover{
+    width: 300px;
+
+    cursor: pointer;
+}
+/* transition use in only parent element 
+pseudo class 
+:hover 
+:visited 
+:active
+
+pseudo element 
+::before  */

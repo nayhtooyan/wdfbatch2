@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Date Time</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+        <div class="footer">
+            <small>Copyright <span id="autoyear">2023</span></small>
+        </div>
+
+        <script type="text/javascript">
+            
+            //new Date() //class //object 
+            let date = new Date(); //Wed Feb 11 2026 20:58:07 GMT+0630 (Myanmar Time
+            console.log(date);
+            console.log(new Date());//Wed Feb 11 2026 20:58:43 GMT+0630 (Myanmar Time)
+
+                        // class       method 
+            let getdate = new Date().getDate();
+            console.log(getdate); //11
+                        // class     method 
+            let hour = new Date().getHours();
+            console.log(hour); //21
+
+            let minutes = date.getMinutes();
+            console.log(minutes);
+
+            let seconds = date.getSeconds();
+            console.log(seconds);
+
+            // 1s = 1000ms 
+            let time = new Date().getTime();
+            //1 jan 1970 > up to now 
+            console.log(time);
+
+            let now = Date.now();
+            console.log(now);
+
+            //array []
+            //  0       1     2    3    4       5       6      7    8   9   10      11
+            // ['jan','feb','mar','apri,'may','june','july','aug','sep','oct','nov','dec']
+            // index number = 0 
+            let month = date.getMonth();
+            console.log(month);  //1 
+                // 0    1
+            // ['sun','mon']
+            let day = new Date().getDay();
+            console.log(day); //1
+
+            let year = date.getFullYear();
+            console.log(year); //2026
+
+            // UTC = Coordinate Universal Time (-12 to  +12)
+            let utcyear = date.getUTCFullYear();
+            console.log(utcyear);
+
+            // document.write(year);
+
+            // document.getElementById("autoyear").innerText = year;
+            // document.getElementById('autoyear').textContent = year;
+            document.getElementById('autoyear').innerHTML = year;
+            // content between tag 
+
+            let birthday = new Date();
+                birthday = new Date('1-11-2020'); //Sat Jan 11 2020 00:00:00 GMT+0630 (Myanmar Time)
+                birthday = new Date('9-25-2020 11:35:06'); //Fri Sep 25 2020 11:35:06 GMT+0630 (Myanmar Time)
+                birthday = new Date('Aug 1 2023 15:55:02'); //Tue Aug 01 2023 15:55:02 GMT+0630 (Myanmar Time)
+            console.log(birthday);
+
+                // array method // index number so strating with 0 
+                birthday.setMonth(2); //mar
+                birthday.setDate(25); //25
+                birthday.setFullYear(2025); //2025
+
+                birthday.setHours(16);
+                birthday.setMinutes(23);
+                birthday.setSeconds(23);
+
+            console.log(birthday);
+
+
+
+        </script>
+    </body>
+</html>
+
+<!-- 16SH  -->

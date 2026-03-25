@@ -1,0 +1,60 @@
+h1{
+    color: blue;
+}
+
+h2{
+    color: steelblue;
+}
+
+/* Group Selector (,) */
+
+h3,h4,h5,h6,span,i,b{
+    color: red;
+    font-size: 5px;
+}
+
+/* Overwrite , Override  */
+
+h3{
+    /* color: red; */
+    font-size: 25px;
+}
+
+h4{
+    color: green;
+    font-size: 35px;
+}
+
+h5{
+    /* color: red; */
+    font-size: 45px;
+}
+
+h6{
+    /* color: red; */
+    font-size: 55px;
+}
+
+span{
+    color: green;
+    font-size: 20px;
+}
+
+i{
+    font-size: 20px;
+}
+
+b{
+    font-size: 20px;
+}
+
+/* 3ES  */
+
+/* 
+1. Element Selector 
+    Single Selector 
+    Group Selector(,)
+2. ID Selector 
+3. Class Selector  
+    
+*/

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Type Conversion</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            //String (Character Array in js)
+
+            let power;
+                power = 'aung aung';
+            console.log(power);
+            console.log(typeof power); //string
+            // lenght keyword = array method 
+            // lenght start in 1 
+            console.log(power.length); //9
+
+            //Number to String 
+                power = 20;
+                // power = String(20);
+                power = String(power);
+
+            console.log(power);
+            console.log(typeof power); //string
+            console.log(power.length); //2 
+
+            //Boolean to String 
+
+                power = true;
+                power = String(power);
+
+            console.log(power);
+            console.log(typeof power); //string
+            console.log(power.length); //4
+
+            //Array to String
+
+                power = [1,2,3,4,5];
+                power = String(power);
+
+            console.log(power);
+            console.log(typeof power);
+            console.log(power.length);
+
+            // ------------------------------------------------------
+
+            //String to number 
+
+                power = "50";
+                // power = Number(power);
+                power = +power;
+
+            console.log(power); 
+            console.log(typeof power); 
+            console.log(power.length); //undefined
+
+                // power = prompt('Enter your number'); 
+                // power = Number(power);
+                // NaN =  Not a Number
+                // 1248 
+                power = Number("aung aung");
+                power = Number([1,2,3,4,5]);
+            
+            console.log(power); 
+            console.log(typeof power);
+            console.log(power.length);
+
+                power = 10 + +"33.45";
+
+            console.log(power); 
+            console.log(typeof power); 
+            console.log(power.length); 
+
+                power = 123;
+                power = "123.001";
+             
+            console.log(power); //123.456
+            // console.log(power.toFixed(4)); //123.4560
+
+            // Integer 
+            console.log(parseInt(power)); //123
+
+            console.log(parseFloat(power));  
+            console.log(typeof power); 
+            console.log(power.length); 
+
+
+            // length (Array method) string character array in js 
+            // number (number method)
+            // toFixed (number method )
+
+            // ------------------------------------------
+
+            // Boolean to Number 
+
+                power = false; 
+                // power = +true;
+                // power = Number(power);
+                power = +(false);
+
+                // true = 1 , false = 0
+
+            console.log(power); //0
+            console.log(power.toFixed(2));
+            console.log(typeof power); //number
+            console.log(power.length); //undefined
+
+            // String to Array 
+
+            // String is not pure array is a character array 
+
+                power = "Lu Hpring"; //9
+                power = Array.from(power);
+
+            console.log(power); //0
+            console.log(typeof power); //string
+            console.log(power.length); // 9
+
+            // Note - number ,boolean ,object can't convert to array 
+
+
+            
+
+
+    
+
+
+        </script>
+    </body>
+</html>
+
+<!-- 25LG  -->
+
+
+<!-- pos =  point of sale 
+
+item    qty     price
+01      50      200.00 -->
+
+
+

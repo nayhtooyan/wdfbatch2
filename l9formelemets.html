@@ -1,0 +1,159 @@
+<html>
+    <head>
+        <title>Form Elements</title>
+    </head>
+    <body>
+
+        <form>
+
+            <label for="firstname">First Name</label>
+            <input type="text" name="firstname" id="firstname" placeholder="Enter your first name" autocomplete="off" minlength="0" maxlength="4"  autofocus  />
+
+            <br/><br/>
+
+            <label for="lastname">Last Name</label>
+            <input type="text" name="lastname" id="lastname" placeholder="Enter your last name" autocomplete="off" />
+
+            <br/><br/>
+
+            <label for="phone">Phone Number</label>
+            <input type="number" name="phone" id="phone" placeholder="Enter your number" autocomplete="off" />
+
+            <br/><br/>
+
+            <label for="age">Age</label>
+            <input type="number" name="age" id="age" min="15" max="65" placeholder="Enter your age"/>
+
+            <br/><br/>
+
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male" value="1"/>
+
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female" value="0"/>
+
+            <br/><br/>
+
+            <label for="gr">Green</label>
+            <input type="checkbox" name="favcolor" id="gr" value="1" disabled/>
+
+            <label for="bl">Blue</label>
+            <input type="checkbox" name="favcolor" id="bl" value="2"/>
+
+            <label for="ba">Black</label>
+            <input type="checkbox" name="favcolor" id="ba" value="3"/>
+
+            <br/><br/>
+
+            <label>Citizen</label>
+            <select name="citizen" id="" class="">
+                <option selected disabled>Choose your country</option>
+                <option value="mm">Myanmar</option>
+                <option value="th">Thailand</option>
+                <option value="ve">Vietnam</option>
+                <option value="ch">China</option>
+            </select>
+
+            <br/><br/>
+
+            <label>Role</label>
+            <select name="role[]" id="" class="" multiple>
+                <option selected disabled>Choose your role</option>
+                <option value="bd">Backend Develooper</option>
+                <option value="fd">Frontend Developer</option>
+                <option value="de">Designer</option>
+                <option value="pm">Project Manager</option>
+                <option value="dr">Director</option>
+                <option value="ad">Admin</option>
+            </select>
+
+            <br/><br/>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" name="dob" id="dob"/>
+
+            <br/><br/>
+
+            <label for="book">Booking Time</label>
+            <input type="time" name="book" id="book"/>
+
+            <br/><br/>
+
+            <label for="app">Appointment</label>
+            <input type="datetime-local" name="app" id="app"/>
+
+            <br/><br/>
+
+            <label>Volume</label>
+            <input type="range" name="vol" id="vol" min="0" max="200" step="20" value="100"/>
+
+            <br/><br/>
+
+            <label for="nrc">NRC</label>
+            <input type="file" accept="image/*" capture="user" name="nrc" id="nrc"/> 
+            <!-- * = unversal Jpg , png , jpeg , gif ,
+             caputre = user only in andriod  -->
+
+            <br/><br/>
+
+            <label for="vd">Video Attactment</label>
+            <input type="file" accept="video/*" capture="environment" name="vd" id="vd"/>
+            <!-- capture = environment is work video cam  -->
+
+            <br/><br/>
+
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email"/>
+            
+            <br/><br/>
+
+            <label>Bio</label>
+            <textarea rows="5" name="bio" id="bio" class="bio" minlength="0" maxlength="200" spellcheck="false"></textarea>
+
+            <!-- hidden can use as stand alone attri and value of attri  -->
+
+            <br/><br/>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password"/> 
+
+            <br/><br/>
+
+            <button type="submit">Sumbit</button>
+            <button type="button">Login</button>
+            <button type="reset">Reset</button>
+
+
+
+            <!--    submit - sent date to datebase 
+            button - have no effect 
+            rest - delete all data  -->
+
+
+
+
+        </form>
+
+
+    </body>
+</html>
+
+<!-- 
+male - 1 = 4bit 16bit
+       10 = 40bit 
+       100 = 400bit 
+       20RA
+
+       Stand Alone Attributes / Without Value Attributes 
+       Attributes that doesn't have value  
+       1. selected
+       2. disabled
+       3. readonly
+       4. required - input / textarea
+       5 autofocus 
+       
+
+
+`      24BT
+       -->
+

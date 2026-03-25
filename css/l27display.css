@@ -1,0 +1,65 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+.div1{
+    width: 500px;
+    height: 300px;
+
+    background-color: purple;
+        /* t b l r  */
+    /* margin: 30px; */
+            /* t/b  l/r  */
+    /* margin: 20px 50px; */
+            /* t    r     b    l  */
+    /* margin: 10px 20px 30px 40px; */
+
+    /* margin-top: 40px; */
+    /* margin-right: 50px; */
+    /* margin-left: 50px; */
+    /* margin-bottom: 40px; */
+
+}
+
+.div2{
+    width: 500px;
+    height: 300px;
+
+    background-color: cyan;
+    /* color: red; */
+
+    margin-top: 40px;
+}
+
+.div2 .blank{
+    background-color: green;
+    color: #fff;
+
+    /* display: block; */
+    display: inline;
+}
+
+.d1{
+    width: 200px;
+    height: 200px;
+
+    background-color: steelblue;
+        /* bsc / ssc  */
+    border: 2px solid orange;
+
+    /* 0 - 1 */
+    /* opacity: 0; */
+    /* visibility: hidden; */
+    /* visibility: visible; */
+    /* transform: scale(0); */
+    display: none; /*s removes the element from the flow */
+}
+
+.d2{
+    width: 200px;
+    height: 200px;
+
+    background-color: deeppink;
+        /* bsc / ssc  */
+    border: 2px solid cyan;
+}

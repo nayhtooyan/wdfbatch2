@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Statement</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            // Comparison Operators 
+
+            // 1 == (equal to)
+            // 2 === (equal to)
+            // 3 != (not equal)
+            // 4 !== (not equal)
+            // 5 > (greater than)
+            // 6 < (less than)
+            // 7 >= (greate than equal)
+            // 8 <=  (less than equal)
+
+            // 9 ? (statement ) {tenary operator }
+
+            // Assigmnet Operators 
+
+            // 1 = 
+            // 2 +=
+            // 3 -= 
+            // 4 *=
+            // 5 /= 
+            // 6 %= 
+
+            // Logical Operators (3)
+
+            // 1 && and 
+            // 2 || or 
+            // 3 ! not 
+
+            // ------------------------------------------------------------
+            // ? (statement ) {tenary operator }
+
+            const a = "200";
+            const b = 200;
+                        // statement/condition ? "true":"false";
+            console.log(a > b ? "yes":"no");
+            console.log(a < b ? "yes":"no");
+
+            console.log(a == b ? "correct": (a < b) ? "a less than b":"a greater than b");
+            // ==  only check value 
+
+            const num1 = 800;
+            const num2 = 600;
+            //  === check value/data type 
+            console.log("=== equl result = " + (num1 === num2 ? "True":"False"));
+            // != only check value 
+            console.log("!= not equl result = " + (num1 != num2 ? "True":"False"));
+            // !== check vlaue/data type
+            console.log("!== not equl result = " + (num1 !== num2 ? "True":"False"));
+            // >= only check value 
+            console.log(">= greater than equl result = " + (num1 >= num2 ? "True":"False"));
+            // <= only check value 
+            console.log("<= less than equl result = " + (num1 <= num2 ? "True":"False"));
+
+            // ---------------------------------------------------
+      
+            //1. if statement
+
+            // if(condition){
+            //     what do we want
+            // };
+            
+            const index = 50;
+
+            // if(index > 10){
+            //     console.log("Yes");
+            // };
+
+            if(index < 10){
+                console.log("Yes");
+            }else{
+                console.log("No");
+            }
+
+            if(index == "50"){
+                console.log('yes');
+            }else{
+                console.log("no");
+            }
+
+            if(index != "50"){
+                console.log('yes');
+            }else{
+                console.log("no");
+            }
+
+            if(index !== "50"){
+                console.log('yes');
+            }else{
+                console.log("no");
+            }
+
+
+            //2. else if() - php 
+
+            // if(condition){
+            //     code to be excute
+            // }esle if(conditoin){
+            //     code to be excute
+            // }else{
+            //     code to be excute
+            // }
+
+            const c = 800;
+            const d = 1000; 
+
+            if(c > d){
+                console.log("yes c greater than d");
+            }else if(c === d){
+                console.log('c is equal d');
+            }else if(c < d){
+                console.log('c is less than d')
+            }else{
+                console.log("wrong");
+            }
+
+            // ----------------------------------------------------------
+
+            // Nested Condition 
+
+            const passwrod = "abc123456";
+
+            console.log(passwrod.length);//6
+
+            // if(passwrod.length >= 8){
+            //     console.log("Good");
+            // }else{
+            //     console.log('Password must be longer');
+            // }
+
+            if(passwrod.length >= 8){
+                if(passwrod.indexOf(' ') === -1){
+                    console.log('valid password');
+                }else{
+                    console.log("pw can't cotain space");
+                }
+            }else{
+                console.log("Must be logner");
+            }
+
+            //3. Switch Statement 
+
+            // switch(statement){
+            //     case condition: 
+            //         what we want;
+            //     break;
+            //     case condition:
+            //         what we want;
+            //     break;
+            //     default:
+            //         what we want;
+            //     break;
+            // }
+
+            const color = 'white';
+
+            switch(color){
+                case "red":
+                    console.log('my fav color is not red');
+                break;
+                case "white":
+                    console.log('my fav color is not white');
+                break;
+                case "green":
+                    console.log("my fav color is not green");
+                break;
+                default:
+                    console.log("Game over");
+                break;
+            }
+
+            if(color === 'red'){
+                console.log('my fav color is not red');
+            }else{
+                console.log('Game over');
+            }
+
+            let getdays = new Date().getDay(); //2
+
+            console.log(getdays);
+
+            let today;
+
+            switch(getdays){
+                case 0:
+                    today = "Sunday";
+                break;
+                case 1:
+                    today = "Monday";
+                break;
+                case 2:
+                    today = "Tuesday";
+                break;
+                case 3: 
+                    today = "Wednesday";
+                break;
+                case 4:
+                    today = "Thursday";
+                break;
+                case 5:
+                    today = "Friday"; 
+                break;
+                default:
+                    today = "Saturaday";
+                break;
+            }
+
+            console.log(today);
+
+            let x = 50;
+            let y = 60;
+
+                // x %= y;
+            console.log(x);
+
+            const username = prompt("Enter Username");
+            const password = prompt("Enter Password");
+
+            console.log(username , password);
+            console.log(typeof password);
+
+            if(username === "aungaung" && password === "123456"){
+                console.log("Welcome Aung Aung");
+            }else{
+                console.log("Try again");
+            }
+            
+
+        </script>
+    </body>
+</html>
+
+<!-- 10ST  -->
+
+<!-- AYA  -->
+<!-- UAB  -->
+<!-- 16IE  -->
+
+
+
+

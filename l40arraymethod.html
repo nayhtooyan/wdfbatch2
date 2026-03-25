@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Array Method</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            let arrcolor = ['red','green','blue','black','yellow'];
+
+            console.log(arrcolor);
+            console.log(arrcolor.length);
+            console.log(arrcolor[2]);
+
+            // indexOf(value) 
+            // give value and take index 
+
+            console.log(arrcolor.indexOf("black")); //3
+            console.log(arrcolor.indexOf("blacK")); //-1
+
+            const name = "Pwint Pwint";
+
+            console.log(Array.isArray(name)); //false
+            console.log(Array.isArray(arrcolor)); //true
+
+            // join(delimeter) 
+
+            // console.log(arrcolor.toString());
+            console.log(arrcolor.join());
+            console.log(arrcolor.join("-"));
+
+            const items = ['water','candy','chocolate','banana','energy drink'];
+                items[1] = "sweet";
+                items[3] = 'apple';
+                items[5] = "orange";
+                // items[7] = 'ice cream';
+
+            console.log(items);
+            console.log(items.length);
+            console.log(items[1]);
+            console.log(items[3]);
+
+            //push(value); Aarray method
+            // add new value form the end of the array 
+
+            items.push("snack");
+            items.push('blueberry');
+
+            console.log(items);
+
+            //unshift(value);
+            // add new value form the start of the array 
+
+            items.unshift("water melon");
+            items.unshift("juice");
+
+            console.log(items);
+
+            // ------------------------------------------
+
+            //shift();
+
+            items.shift();
+            items.shift();   
+            // delete value form the strar of the array 
+
+            console.log(items);
+
+            //pop() 
+
+            items.pop();
+            items.pop();
+            // delete value form the end of the array 
+
+            console.log(items);
+
+            //delete() 
+            // keyward 
+            // just delete value not index so deleted value may left empty array room 
+
+            delete items[2];
+
+            console.log(items);
+
+            //conct();
+            // Main Array.concat(array)
+
+            const name1 = ["aung aung",'maung maung'];
+            const name2 = ['aye aye','hla hla'];
+
+            console.log(name1.concat(name2));
+
+            //splice(index,lenght);
+            // array method 
+
+            const cutitems = items.splice(0,2);
+
+            console.log(cutitems);
+
+            //sort()  A -Z 
+
+            const arrcombine = name1.concat(name2);
+
+            console.log(arrcombine);
+            console.log(arrcombine[1]);
+            console.log(arrcombine.sort());
+
+            //reverse() Z- A 
+
+            console.log(arrcombine.reverse());
+
+            
+
+            
+
+        </script>
+    </body>
+</html>
+
+<!-- 9AM  -->
+
+<!-- AYA  -->
+<!-- UAB  -->
+
+
+
+

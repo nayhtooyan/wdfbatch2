@@ -1,0 +1,70 @@
+.div1{
+    width: 200px;
+    height: 200px;
+
+    background-color: red;
+}
+
+.div2{
+    width: 200px;
+    height: 200px;
+
+    background-color: blue;
+}
+
+.div1 p{
+    color: green;
+}
+
+.maindiv > div{
+    width: 200px;
+    height: 200px;
+
+    background-color: steelblue;
+}
+
+/* pseudoclass (:) */
+/* :first-child (all child ) */
+/* :last-child (all last child ) */
+
+/* .div1:first-child{
+    background-color: yellow;
+} */
+
+/* p:first-child{
+    background-color: purple;
+} */
+
+/* --------------------------------------------------- */
+/* :first-of-type ( same element type ) */
+/* :last-of-type ( same element type ) */
+
+.div1:first-of-type{
+    background-color: red;
+}
+
+/* .div5:last-of-type{
+    background-color: green;
+} */
+
+
+/* Ordinary Number - 1st , 2nd , 3rd , .... nth */
+
+.div3:nth-child(5){
+    background-color: green;
+}
+
+/* nth-of-type ( same element type ) */
+
+.div1:nth-of-type(1){
+    background-color: orange;
+}
+
+.div2:nth-of-type(2){
+    background-color: pink;
+}
+
+/* 14PC  */
+
+
+

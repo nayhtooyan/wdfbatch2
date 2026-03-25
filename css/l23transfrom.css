@@ -1,0 +1,117 @@
+:root{
+    --gr: green;
+    --re: red;
+    --bl: blue;
+    --yl: yellow;
+}
+
+.div1{
+    width: 100px;
+    height: 100px;
+
+    background-color: var(--gr);
+
+    transform: rotate(360deg);
+}
+
+.div2{
+    width: 100px;
+    height: 100px;
+
+    background-color: var(--re);
+
+    transform: rotate(1turn);
+}
+
+.div3{
+    width: 100px;
+    height: 100px;
+
+    background-color: var(--bl);
+
+    transform: rotateX(45deg);
+}
+
+.div4{
+    width: 100px;
+    height: 100px;
+    background-color: var(--yl);
+
+    transform: rotateY(45deg);
+}
+
+.div5{
+    width: 100px;
+    height: 100px;
+    background-color: var(--gr);
+
+    transform: rotateY(90deg);
+}
+
+.div6{
+    width: 200px; 
+    height: 100px;
+    background-color: var(--bl);
+                /* x,y  */
+    transform: scale(2); 
+}
+
+.div7{
+    width: 100px; 
+    height: 100px;
+    background-color: var(--re);
+                /* x,y  */
+    /* transform: scaleX(2);  */
+    /* transform: scaleY(2); */
+}
+
+.div8{
+    width: 100px; 
+    height: 100px;
+    background-color: var(--yl);
+                /* x,y  */
+    /* transform: skew(25deg); */
+    transform: skew(-20deg);
+}
+
+.div9{
+    width: 100px; 
+    height: 100px;
+    background-color: var(--gr);
+                /* x  */
+    /* transform: translate(100px); */
+    /* transform: translate(200%); */
+
+    /* transform: translateX(100px); */
+    /* transform: translateY(200px); */
+    /* transform: translateY(-100px); */
+    /* transform: translate(100px,200px); */
+    /* transform: translate(-100px,-200px);  */
+
+    transform: translateX(200px) translateY(-100px) rotate(45deg) scale(2) skew(20deg);
+}   
+
+
+h1{
+    text-align: center;
+    color: skyblue;
+}
+
+
+p.text{
+    color: steelblue;
+    text-align: center;
+}
+
+@media(max-width:550px){
+    h1{
+        font-size: 25px;
+        color: green;
+    }
+    p.text{
+        font-size: 20px;
+        color: red;
+    }
+}
+
+/* 26ME */

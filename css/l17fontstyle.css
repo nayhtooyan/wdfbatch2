@@ -1,0 +1,56 @@
+/* at rules  */
+/* @identifier (Rules) */
+@import url(l19addfile.css);
+
+@import url('https://fonts.googleapis.com/css2?family=Stick&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Telivigala&display=swap');
+/* at rules doesn't mean always top of the universal selectror  */
+
+*{
+    font-family: "Stick";
+}
+
+
+.h1{
+    font-size: 50px;
+
+    /* cursor: pointer; */
+ }
+
+.p1{
+    font-family: Arial;
+}
+
+.p2{
+    font-family: 'Time New Roman';
+}
+            
+.p3{
+    font-family: Century,Arial,'Time New Roman';
+}
+
+
+.p7{
+    font-family: "Akaya Telivigala", system-ui;
+
+    background-color: red;
+}
+
+
+
+.p5{
+    font-family: "Stick";
+}
+
+/* overwrite or override  */
+
+.p6{
+    font-family: "Akaya Telivigala", system-ui;
+}
+
+.p8{
+    background-color: purple;
+}
+
+
+/* Universal Selector *  */

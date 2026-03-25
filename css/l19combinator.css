@@ -1,0 +1,161 @@
+/* Tag to Tag  */
+
+/* div span{
+    color: green;
+} */
+
+/* space do relationship between div(parent elment) and span(child element)  */
+
+
+
+/* Multi Tag to Tag  */
+
+/* div span p{
+    color: green;
+} */
+
+/* div span p{
+    color: red;
+} */
+
+/* ------------------------------------------ */
+
+/* Tag to Class  */
+/* div .address{
+    color: green;
+}
+
+span .address{
+    color: red;
+} */
+
+/* parent always in front of space
+child always after space */
+
+/* Multi Tag to Class   */
+
+/* div span .address{
+    color: red;
+} */
+
+/* -------------------------------------------- */
+/* Multi Tag to same class  */
+
+small.name{
+    color: blue;
+}
+div p.name{
+    color: green;
+}
+
+/* ------------------------------------- */
+
+/* Class to class */
+
+.money .currency{
+    color: red;
+}
+
+.bank .money .crypto{
+    color: green;
+}
+
+.bank .money{
+    color: blue;
+}
+
+/* Class to Tag */
+
+/* .poem p{
+    color: red;
+}
+
+.poem b{
+    color: green;
+} */
+
+
+/* Class to Multi Tag  */
+
+.poem b span{
+    color: blue;
+}
+
+/* Same Class  */
+
+.mobile.mi{
+    color: red;
+}
+
+.mobile.ios{
+    color: green;
+}
+
+
+/* Class to Same Class  */
+
+.vehicle .car.hon{
+    color: blue;
+}
+
+.vehicle .car.toy{
+    color: red;
+}
+
+/* Class to tag by group selector(,)  */
+
+.div1 p, .div1 b{
+    color: green;
+}
+
+/* Child Selector ( > ) */
+/* parent > child */
+.div3 > p{
+    color: red;
+}
+
+.div3 > .div4 > p{
+    color: green;
+}
+
+/* General Sibling Selector ( ~ ) similar */
+
+/* .div6 b{
+    color: red;
+} */
+
+/* .div6 > b{
+    color: green;
+} */
+
+/* .div6 ~ b{
+    color: blue;
+} */
+
+/* .div6 ~ i{
+    color: green;
+} */
+
+.div6 ~ h3{
+    color: red;
+}
+
+/* Adjacent Sibling Selector (+) */
+
+/* .div10 b{
+    color: green;
+} */
+
+/* .div10 ~ b{
+    color: blue;
+} */
+
+.div10 + b{
+    color: red;
+}
+
+.div10 + i{
+    color: green;
+}
+
+/* 13EC */

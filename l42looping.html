@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Looping</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+
+
+        <script type="text/javascript">
+
+            const arrcolors = ['red','green','blue','white','pink','orange'];
+
+            console.log(arrcolors[2]); 
+
+            // 1. For Loop
+                // start    ,  end     ,   ?
+            // for(statement 1;statement 2;statement 3){
+            //     wirte what we wanat;
+            // }
+
+            // for(var i=0;i < 5;i++){
+            //     console.log(i); // 0 - 4
+            // }
+            
+            // console.log(i);
+
+            // for(let p = 10;p <= 20;p++){
+            //     console.log(p); // 10 - 20
+            // }
+
+            // console.log(p); // p is not defined 
+
+            // Global Scope and Local Scope 
+
+            // for(var k =0; k <= 10;k++){
+
+            //     if(k === 5){
+            //         console.log(`${k} is my number`);
+            //     }
+
+            //     console.log(k);
+            // }
+
+
+            // console.log('k outside value is = ' + k );
+
+            // for(var q = 0;q <= 10;q++){
+               
+            //     if(q === 4){
+            //         console.log(q + " is my number");
+            //         break;
+            //     }
+
+            //     console.log(q);
+            // }
+
+            // console.log('q outside value is  = ' + q); // 4
+
+            // for(var d = 10;d > 0;d--){
+            //     console.log(d);
+            // }
+
+            // console.log('d outside value is = ' + d);
+
+            //Exercise 
+
+            // console.log(arrcolors.length);
+
+            // for(var c = 0; c < arrcolors.length;c++){
+            //     console.log(c);
+            //     console.log(arrcolors[c]);
+            // }
+
+            // console.log('c outside value is = ' + c);
+
+            // const people = [
+            //     {
+            //         name:"aung aung",
+            //         age:25
+            //     },
+            //     {
+            //         name:'zaw zaw',
+            //         age:26
+            //     }
+            // ];
+            
+
+            // console.log(people);
+            // console.log(people[1].name);
+
+            // for(var x =0;x < people.length;x++){
+            //     console.log(x);
+            //     console.log("Name = "+people[x].name + " Age = "+people[x].age);
+            // }
+
+            // console.log('x outside value = ' +x);
+
+            // -------------------------------------------------------------------
+            
+            // 2. For In Loop (Array Method)
+
+            // for(key/idx in object/array){
+            //     what we want;
+            // }
+
+
+            let students = {
+                name:"Aung Zaw",
+                city:"Yangon",
+                parent:"U Mya",
+                phone:"09787979"
+            };
+
+            console.log(students);
+
+            for(key in students){
+                console.log(key);
+                // console.log(students.key); //undefined dot(.) notation
+                console.log(students[key]); // bracket notation 
+            }
+
+            const cumstomer = ['aung aung','zaw zaw','maung maung'];
+
+            console.log(cumstomer);
+
+            for(idx in cumstomer){
+                console.log(idx); //string 
+                console.log(cumstomer[idx]);
+            }
+
+            //3. For of Loop (Array)
+
+            // for(value of array){
+            //     what we want;
+            // }
+
+            const ladies = ["Myat Noe",'May May',"Yu Yu","Aye Aye"];
+
+            // console.log(ladies);
+
+            for(lady of ladies){
+                console.log(lady);
+            }
+
+            const hay = 'thank you';
+            // character array 
+
+            for(value of hay){
+                console.log(value);
+            }
+
+            let single = {
+                name:'zaw zaw',
+                age:'25'
+            }
+         
+            // console.log(single);
+
+            // for(val of single){
+            //     console.log(val);
+            // }
+
+            // -------------------------------------------------------
+
+            // 4. While loop
+
+            // start 
+
+            // while(condition){
+            //     Before
+            //     what we want;
+            //     After 
+            // }
+            
+            // let b = 0;
+
+            // while(b < 10){
+            //     console.log('b value is = '+b);
+            //     b++;
+            // }
+
+            // console.log("b outside value = "+b);
+
+            // let c = 0;
+
+            // while(c < 10){
+            //     c++;
+            //     console.log('c value i = '+c)
+            // }
+
+            // console.log('c outside vlaue = '+c);
+
+            // const colors = ['red','green','blue','white'];
+
+            // let num = 0;
+
+            // while(num < colors.length){
+            //     num++;
+            //     console.log('Color is = ' + colors[num]);
+            //     console.log(num);
+            //     // num++; // 0 - 4
+            // }
+
+            // const mobile = [
+            //     {
+            //         model:'Samsung',
+            //         ram:"8 GB",
+            //         storage: "512 GB"
+            //     }
+            // ];
+
+            // let num2 = 0;
+
+            // while(num2 < mobile.length){
+            //     console.log('model is = '+ mobile[num2].model + " Ram is = " 
+            //     +mobile[num2].ram + " Stoarage is = "+mobile[num2].storage);
+            //     num2++;
+            // }
+
+            // --------------------------------------------------------------
+
+            //5. Do While loop
+
+            // start
+
+            // do{
+            //     before
+            //     what we want;
+            //     after
+            // }while(condition)
+
+            // let d = 0;
+
+            // do{
+            //     console.log('d value is  = '+d);
+            //     d++;
+            // }while(d < 10)
+
+            // console.log('d outside value = '+d);
+
+            // let g = 0;
+
+            // do{
+            //     g++;
+            //     console.log('g value is = '+g);
+            // }while(g < 5)
+
+            let col = ['red','green','blue','black','white'];
+
+            let num3 = 0;
+
+            do{
+                console.log('color is = ' + col[num3]);
+                num3++;
+            }while(num3 < col.length)
+
+            // ---------------------------------------------------------------
+
+            //6. for each loop (to be continue ..........)
+
+            // mainarray.foreach(function(value,index,array){
+            //     what we want; 
+            // });
+
+        </script>
+    </body>
+</html>
+
+
+<!-- AYA  -->
+<!-- UAB  -->
+<!-- 18FI  -->
+
+
+
+
